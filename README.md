@@ -3,16 +3,26 @@
 <p align="center">Download Smarter. Download Faster.</p>
 <p align="center">AKS Technologies &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Lifetime free</p>
 
-## Windows preview
+## [Download ADM for Windows](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.0-preview.20261218/ADM_Setup.exe)
 
-ADM manages downloads locally, with a queue, pause and resume, scheduled transfers, duplicate handling and file verification. No subscription, account or ads.
+**Version 1.0.0 preview** | 18 December 2026 | Windows 10 and 11, x64 | 121.5 MiB
 
-**Release status** — The first Windows preview is being checked for distribution. No official installer or browser store listing is available here yet. Only use assets published under [Releases](../../releases). GitHub's automatic source archives contain these public documents.
+[Release notes and SHA-256](https://github.com/abhishek027aks/AKS-Download-Manager/releases/tag/v1.0.0-preview.20261218) | [Download checksum](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.0-preview.20261218/SHA256SUMS.txt)
+
+Choose **ADM_Setup.exe** to install or update ADM. This preview is unsigned. Check the SHA-256 against the release notes before running the installer. GitHub's automatic ZIP and TAR archives contain only the public project files.
+
+## Getting started
+
+1. Open **New Download** and paste a direct file link or a supported video URL.
+2. Choose the video quality if prompted, then start the download.
+3. Use **Downloads** to pause, resume or open a completed file.
+
+ADM also supports scheduled transfers, duplicate handling and file verification. No subscription, sign-in or ads.
 
 ## Browser integration
 
-The Windows companion is required. Extension packages are being prepared for store review. After approval, you will be able to send direct links and eligible browser downloads to ADM. Protected streams and browser-only sign-in sessions can require the original browser.
+The installer includes companion files v1.0.4 and registers the Windows Native Messaging host. Browser store listings are pending. Setup alone cannot activate the extension in a new browser. Some player pages have no direct download link. Use the provider's offline option for protected content.
 
-[Extension privacy notice](PRIVACY.md) · [Report a problem](../../issues)
+[Extension privacy notice](PRIVACY.md) | [Report a problem](https://github.com/abhishek027aks/AKS-Download-Manager/issues)
 
 Please omit private URLs, credentials and personal files from public reports.
