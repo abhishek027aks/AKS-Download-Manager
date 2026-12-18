@@ -3,13 +3,19 @@
 <p align="center">Download Smarter. Download Faster.</p>
 <p align="center">AKS Technologies &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Lifetime free</p>
 
-## [Download ADM for Windows](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.0-preview.20261218.1553/ADM_Setup.exe)
+## [Download ADM for Windows](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.1/ADM_Setup.exe)
 
-**Version 1.0.0 preview** | 18 December 2026, 3:53 PM IST | Windows 10 and 11, x64 | 121.5 MiB
+**Version 1.0.1 preview** | 18 December 2026 | Windows 10 and 11, x64 | 121.5 MiB
 
-[Release notes and SHA-256](https://github.com/abhishek027aks/AKS-Download-Manager/releases/tag/v1.0.0-preview.20261218.1553) | [Download checksum](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.0-preview.20261218.1553/SHA256SUMS.txt)
+[Release notes and SHA-256](https://github.com/abhishek027aks/AKS-Download-Manager/releases/tag/v1.0.1) | [Download checksum](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.1/SHA256SUMS.txt)
 
-Choose **ADM_Setup.exe** to install or update ADM. This preview is unsigned. Check the SHA-256 against the release notes before running the installer. GitHub's automatic ZIP and TAR archives contain only the public project files.
+Choose **ADM_Setup.exe** to install or update ADM. The Windows installer lacks an Authenticode certificate. Check the SHA-256 against the release notes before running the installer. GitHub's automatic ZIP and TAR archives contain only the public project files.
+
+## Update notifications
+
+Install 1.0.1 manually once if you use an older build. ADM checks GitHub at startup and every six hours while running. Use **Check for Updates** to review changes or **Remind Me Later** to postpone. Automatic checks can be disabled in Settings.
+
+ADM verifies signed release metadata and the installer hash before installation. Pause active transfers before choosing **Update Now**. This is the first release with a signed manifest, so there is no previous signed version to roll back to yet.
 
 ## Getting started
 
