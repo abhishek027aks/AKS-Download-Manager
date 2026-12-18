@@ -3,11 +3,11 @@
 <p align="center">Download Smarter. Download Faster.</p>
 <p align="center">AKS Technologies &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Lifetime free</p>
 
-## [Download ADM for Windows](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.0-preview.20261218/ADM_Setup.exe)
+## [Download ADM for Windows](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.0-preview.20261218.1107/ADM_Setup.exe)
 
-**Version 1.0.0 preview** | 18 December 2026 | Windows 10 and 11, x64 | 121.5 MiB
+**Version 1.0.0 preview** | 18 December 2026, 11:07 AM IST | Windows 10 and 11, x64 | 121.5 MiB
 
-[Release notes and SHA-256](https://github.com/abhishek027aks/AKS-Download-Manager/releases/tag/v1.0.0-preview.20261218) | [Download checksum](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.0-preview.20261218/SHA256SUMS.txt)
+[Release notes and SHA-256](https://github.com/abhishek027aks/AKS-Download-Manager/releases/tag/v1.0.0-preview.20261218.1107) | [Download checksum](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.0-preview.20261218.1107/SHA256SUMS.txt)
 
 Choose **ADM_Setup.exe** to install or update ADM. This preview is unsigned. Check the SHA-256 against the release notes before running the installer. GitHub's automatic ZIP and TAR archives contain only the public project files.
 
