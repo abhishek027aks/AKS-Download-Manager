@@ -1,0 +1,50 @@
+name: Sync ADM release
+on:
+  release:
+    types: [published, edited, released]
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+
+concurrency:
+  group: adm-release-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  publish:
+    if: github.repository == 'abhishek027aks/AKS-Download-Manager'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: main
+      - name: Check release automation
+        run: node --test .github/sync.test.mjs
+      - name: Verify signed release and refresh download links
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/sync.mjs
+      - name: Publish verified changes and request a Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git add -- index.html README.md assets/download.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Sync verified ADM Windows release"
+            git push origin HEAD:main
+          elif [[ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]]; then
+            # Recover if a previous push succeeded but Pages did not rebuild.
+            if curl -fsSL --max-time 20 "https://abhishek027aks.github.io/AKS-Download-Manager/?sync=$(git rev-parse HEAD)" | grep -F "$(grep 'name=\"adm-sha256\"' index.html)" > /dev/null; then
+              echo "Website already matches the verified release."
+              exit 0
+            fi
+          fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

@@ -137,9 +137,9 @@ Capture depends on browser permissions and the site. Full store installation and
 2. Compare the result to the [published checksum](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.2/SHA256SUMS.txt). Stop if the values differ.
 3. Pause any active transfers, exit ADM from the system tray and run the verified installer.
 
-**Already using 1.0.1?** Choose **Check for Updates** to install 1.0.2. Earlier builds require one manual installation. ADM checks GitHub on startup and every six hours while running. Choose **What's New**, **Remind Me Later** or **Update Now**. Automatic checks can be disabled in Settings.
+**Already using 1.0.1 or later?** Choose **Check for Updates** to get the latest signed release. Earlier builds require one manual installation. ADM checks GitHub on startup and every six hours while running. Choose **What's New**, **Remind Me Later** or **Update Now**. Automatic checks can be disabled in Settings.
 
-The updater verifies signed release metadata and the installer hash before installation. **Settings → More → Roll Back ADM** uses the previous signed version when available. The 1.0.2 manifest points to 1.0.1.
+The updater verifies signed release metadata and the installer hash before installation. **Settings → More → Roll Back ADM** uses the previous signed version when available. The signed manifest identifies the rollback version.
 
 ---
 
