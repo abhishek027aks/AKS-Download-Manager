@@ -14,7 +14,7 @@
   <a href="https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.2/ADM_Setup.exe"><strong>ADM_Setup.exe</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/abhishek027aks/AKS-Download-Manager/releases/tag/v1.0.2">Release notes</a> &nbsp; · &nbsp;
   <a href="https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.2/SHA256SUMS.txt">SHA-256</a> &nbsp; · &nbsp;
-  <a href="#feature-guide">All features</a> &nbsp; · &nbsp;
+  <a href="https://abhishek027aks.github.io/AKS-Download-Manager/">Official website</a> &nbsp; &middot; &nbsp; <a href="#feature-guide">All features</a> &nbsp; · &nbsp;
   <a href="#browser-integration">Browsers</a> &nbsp; · &nbsp;
   <a href="https://github.com/abhishek027aks/AKS-Download-Manager/issues/new">Get help</a>
 </p>
