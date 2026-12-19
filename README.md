@@ -5,8 +5,8 @@
 
 <a href="https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.2/ADM_Setup.exe">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/download.svg#still">
-  <img src="assets/download.svg" width="100%" alt="Download ADM 1.0.2 preview for Windows 10 and 11 x64 · 121.5 MiB">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/download.svg?v=1.0.2#still">
+  <img src="assets/download.svg?v=1.0.2" width="100%" alt="Download ADM 1.0.2 preview for Windows 10 and 11 x64 · 121.5 MiB">
 </picture>
 </a>
 
