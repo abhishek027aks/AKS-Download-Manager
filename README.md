@@ -121,7 +121,13 @@ Use content you have permission to save. A player page, private cloud share or b
 
 ## Browser integration
 
-**Companion v1.0.5 is included. Browser store publication is pending.** Setup registers the Windows Native Messaging host. Each browser profile still needs an approved extension. Installing ADM alone cannot enable capture in a new browser.
+### Universal Media Detector
+
+Open **Tools > Media Detector** and paste an authorized link. In the browser, play the video and click **Download with ADM** to choose quality or output. Drag the button to move it, or Alt-click for Auto. The companion popup also lists detected media links.
+
+Choose MP3 or M4A for audio only, or MP4 for video. Available resolutions depend on the source. Size estimates refer to the source and can differ from the converted file. For protected titles, follow the provider's official offline options where available.
+
+**Companion v1.1.0 is included. Browser store publication is pending.** Setup registers the Windows Native Messaging host. Each browser profile still needs an approved extension. Installing ADM alone cannot enable capture in a new browser.
 
 | Browser tools | How they work |
 | --- | --- |
