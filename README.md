@@ -3,17 +3,17 @@
   <img src="assets/adm.svg" width="100%" alt="AKS Download Manager by AKS Technologies · Download Smarter. Download Faster. · Free for life">
 </picture>
 
-<a href="https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.2/ADM_Setup.exe">
+<a href="https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.1.0/ADM_Setup.exe">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/download.svg?v=1.0.2#still">
-  <img src="assets/download.svg?v=1.0.2" width="100%" alt="Download ADM 1.0.2 preview for Windows 10 and 11 x64 · 121.5 MiB">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/download.svg?v=1.1.0#still">
+  <img src="assets/download.svg?v=1.1.0" width="100%" alt="Download ADM 1.1.0 preview for Windows 10 and 11 x64 · 121.6 MiB">
 </picture>
 </a>
 
 <p align="center">
-  <a href="https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.2/ADM_Setup.exe"><strong>ADM_Setup.exe</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/abhishek027aks/AKS-Download-Manager/releases/tag/v1.0.2">Release notes</a> &nbsp; · &nbsp;
-  <a href="https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.2/SHA256SUMS.txt">SHA-256</a> &nbsp; · &nbsp;
+  <a href="https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.1.0/ADM_Setup.exe"><strong>ADM_Setup.exe</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/abhishek027aks/AKS-Download-Manager/releases/tag/v1.1.0">Release notes</a> &nbsp; · &nbsp;
+  <a href="https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.1.0/SHA256SUMS.txt">SHA-256</a> &nbsp; · &nbsp;
   <a href="https://abhishek027aks.github.io/AKS-Download-Manager/">Official website</a> &nbsp; &middot; &nbsp; <a href="#feature-guide">All features</a> &nbsp; · &nbsp;
   <a href="#browser-integration">Browsers</a> &nbsp; · &nbsp;
   <a href="https://github.com/abhishek027aks/AKS-Download-Manager/issues/new">Get help</a>
@@ -21,7 +21,7 @@
 
 **AKS Download Manager** keeps your Windows downloads in one queue. Pause a large transfer, schedule a batch for later or save just the audio from a video. No ads, subscription or ADM account.
 
-> **Windows 10 / 11 x64 · v1.0.2 preview · 18 December 2026**<br>
+> **Windows 10 / 11 x64 · v1.1.0 preview · 20 December 2026**<br>
 > Choose **ADM_Setup.exe**. GitHub's automatic ZIP and TAR archives contain the public project page. Windows may show **Unknown publisher** because the installer lacks an Authenticode certificate. [Verify the installer](#installation-and-updates) before running it.
 
 ![ADM 1.0.2 Midnight Blue dashboard showing a PDF transfer, a paused video and a completed archive](assets/desktop.png)
@@ -133,8 +133,8 @@ Capture depends on browser permissions and the site. Full store installation and
 
 ## Installation and updates
 
-1. [Download ADM_Setup.exe](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.2/ADM_Setup.exe). In PowerShell, open its folder and run `Get-FileHash .\ADM_Setup.exe -Algorithm SHA256`.
-2. Compare the result to the [published checksum](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.0.2/SHA256SUMS.txt). Stop if the values differ.
+1. [Download ADM_Setup.exe](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.1.0/ADM_Setup.exe). In PowerShell, open its folder and run `Get-FileHash .\ADM_Setup.exe -Algorithm SHA256`.
+2. Compare the result to the [published checksum](https://github.com/abhishek027aks/AKS-Download-Manager/releases/download/v1.1.0/SHA256SUMS.txt). Stop if the values differ.
 3. Pause any active transfers, exit ADM from the system tray and run the verified installer.
 
 **Already using 1.0.1 or later?** Choose **Check for Updates** to get the latest signed release. Earlier builds require one manual installation. ADM checks GitHub on startup and every six hours while running. Choose **What's New**, **Remind Me Later** or **Update Now**. Automatic checks can be disabled in Settings.
