@@ -127,6 +127,8 @@ Open **Tools > Media Detector** and paste an authorized link. In the browser, pl
 
 Choose MP3 or M4A for audio only, or MP4 for video. Available resolutions depend on the source. Size estimates refer to the source and can differ from the converted file. For protected titles, follow the provider's official offline options where available.
 
+For SonyLIV and MX Player, open an individual title and choose **Check quality and size**. Availability varies by title. If a link redirects to Prime Video, ADM shows official viewing options. Netflix, Prime Video, JioHotstar and JioTV player pages offer guidance only.
+
 Hover over the player controls to find the movable button near the top right. **Offline options** explains when a player offers no direct link. Detection depends on site permissions and the media the player exposes.
 
 **Setup includes the browser companion. Browser store publication is pending.** Setup registers the Windows Native Messaging host. Each browser profile still needs an approved extension. After updating an unpacked companion, reload it in your browser and refresh open video tabs. Installing ADM alone cannot enable capture in a new browser.
